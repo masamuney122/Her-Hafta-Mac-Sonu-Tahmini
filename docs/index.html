@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Süper Lig Oran &amp; Skor Merkezi — Haftalık Olasılık ve Adil Oranlar</title>
+  <meta name="description" content="Türkiye Süper Lig haftalık 1-X-2 oranları, 2.5 Alt/Üst olasılıkları, 0-0'dan 5-5'e skor matrisi ve son 5 maç form analizi." />
+  <meta property="og:title" content="Süper Lig Oran &amp; Skor Merkezi" />
+  <meta property="og:description" content="Her hafta Süper Lig maçları için 1-X-2 adil oranları, 2.5 Alt/Üst ve kesin skor olasılıkları." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-gold"></div>
+    <div class="glow glow-emerald"></div>
+    <div class="pitch-grid"></div>
+  </div>
+
+  <!-- Üst Navigasyon -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 2L32 8V18C32 26.2 25.8 31.8 18 34C10.2 31.8 4 26.2 4 18V8L18 2Z" stroke="url(#goldGrad)" stroke-width="2" fill="rgba(212,175,55,0.08)"/>
+            <path d="M18 9L24 14L22 22H14L12 14L18 9Z" fill="url(#goldGrad)" opacity="0.9"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="4" y1="2" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F6DC8C"/>
+                <stop offset="1" stop-color="#B88A1E"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Süper Lig</strong>
+          <small>ORAN &amp; SKOR</small>
+        </span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#matches">Haftanın Oranları</a>
+        <a href="#benchmark">Başarı Karnesi</a>
+      </nav>
+
+      <div class="nav-status">
+        <span class="live-dot"></span>
+        <span id="nav-season-badge">2026-27 · Yükleniyor</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Haftanın Özeti -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-tag">HAFTALIK ORAN BÜLTENİ</span>
+            <span class="eyebrow-sep">·</span>
+            <span>TÜRKİYE SÜPER LİG</span>
+          </div>
+          <h1>
+            Haftanın Maçları,
+            <span class="gold-italic">Olasılıklar ve Adil Oranlar.</span>
+          </h1>
+          <p class="hero-lead">
+            Süper Lig'in tüm haftalık karşılaşmaları için <strong>1-X-2 olasılıkları</strong>,
+            <strong>adil oranlar</strong>, <strong>2.5 Alt/Üst</strong> beklentisi,
+            <code>0-0</code>'dan <code>5-5</code>'e skor dağılımı ve son 5 maç form durumu tek ekranda.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#matches" class="btn btn-gold">Haftanın Oranlarını Gör</a>
+            <a href="#benchmark" class="btn btn-ghost">Sezon Başarı Karnesi</a>
+          </div>
+
+          <!-- Haftalık Özet Şeridi -->
+          <div class="kpi-strip" id="hero-kpis">
+            <div class="kpi-card">
+              <span class="kpi-label">Aktif Hafta</span>
+              <strong class="kpi-value mono" id="kpi-round">—</strong>
+              <span class="kpi-sub" id="kpi-season">2026-27 Sezonu</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Haftanın Maçları</span>
+              <strong class="kpi-value mono gold" id="kpi-match-count">—</strong>
+              <span class="kpi-sub" id="kpi-avg-goals">Ort. — gol beklentisi</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">2.5 Üst Favori</span>
+              <strong class="kpi-value mono emerald" id="kpi-over25-count">—</strong>
+              <span class="kpi-sub">Yüksek tempolu maç</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Sezon İsabet Skoru</span>
+              <strong class="kpi-value mono" id="kpi-rps">—</strong>
+              <span class="kpi-sub" id="kpi-eval-n">— maç değerlendirildi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Haftanın Öne Çıkan Maçı (Spotlight) -->
+        <aside class="spotlight-card" id="spotlight-container">
+          <div class="spotlight-skeleton">Haftanın öne çıkan maçı yükleniyor…</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Haftanın Maçları ve Oranları -->
+    <section class="section" id="matches">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">1-X-2 · 2.5 ALT/ÜST · SKOR DAĞILIMI</span>
+            <h2 id="matches-heading">Haftanın Oran ve Skor Tahminleri</h2>
+            <p class="section-desc">
+              Herhangi bir maça tıklayarak <strong>6×6 skor olasılık tablosunu</strong>,
+              <strong>adil oranları</strong> ve <strong>Tahmini İlk 11</strong> bilgisini açabilirsiniz.
+            </p>
+          </div>
+          <div class="controls">
+            <div class="filter-pills" role="tablist" aria-label="Maç filtreleri">
+              <button class="pill active" data-filter="all">Tümü</button>
+              <button class="pill" data-filter="highconf">Net Favori</button>
+              <button class="pill" data-filter="over25">2.5 Üst Favori</button>
+              <button class="pill" data-filter="under25">2.5 Alt Favori</button>
+            </div>
+            <input type="search" id="team-search" class="search-input" placeholder="Takım ara…" aria-label="Takım ara" />
+          </div>
+        </div>
+
+        <div class="match-grid" id="match-grid"></div>
+      </div>
+    </section>
+
+    <!-- Sezon Başarı Karnesi -->
+    <section class="section section-alt" id="benchmark">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SEZON PERFORMANSI</span>
+            <h2>Tahmin Başarı Karnesi</h2>
+            <p class="section-desc">
+              Sezon boyunca oynanmış maçlar üzerinden ölçülen olasılık kalitesi.
+              <strong>RPS</strong> ve <strong>Log-Loss</strong> değerlerinde düşük sayı daha isabetli oran tahminini gösterir.
+            </p>
+          </div>
+        </div>
+
+        <div class="benchmark-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Oran İsabet Karşılaştırması (RPS)</h3>
+              <span class="badge mono">Düşük Daha İyi</span>
+            </div>
+            <div id="rps-bars" class="metric-bars"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Detaylı Sezon Metrikleri</h3>
+              <span class="badge mono" id="backtest-count-badge">— Maç</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Karşılaştırma</th>
+                    <th class="num">RPS ↓</th>
+                    <th class="num">Log-Loss ↓</th>
+                    <th class="num">Brier ↓</th>
+                  </tr>
+                </thead>
+                <tbody id="backtest-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Süper Lig Oran &amp; Skor Merkezi</strong>
+        <p class="footer-note">
+          İstatistiksel olasılık ve adil oran analiz ekranıdır; bahis veya yatırım tavsiyesi değildir.
+        </p>
+      </div>
+      <div class="footer-meta mono" id="footer-updated">Son güncelleme: —</div>
+    </div>
+  </footer>
+
+  <!-- Maç Detay Modalı (Skor Matrisi + Adil Oranlar + Tahmini İlk 11) -->
+  <div class="modal-backdrop" id="match-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Kapat">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

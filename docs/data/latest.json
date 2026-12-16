@@ -1,0 +1,3211 @@
+{
+  "generated_at_utc": "2026-12-16T20:11:43.000439+00:00",
+  "season": "2026-27",
+  "round": 16,
+  "model_name": "hybrid_dc_lgbm_v1",
+  "matches": [
+    {
+      "match_id": 136,
+      "home_team": "Amed SFK",
+      "away_team": "Goztepe",
+      "kickoff_utc": "2026-12-18T17:00:00+00:00",
+      "lambda_home": 1.79,
+      "lambda_away": 1.38,
+      "probs": {
+        "home": 0.4935,
+        "draw": 0.1915,
+        "away": 0.315,
+        "over_25": 0.6184,
+        "under_25": 0.3816
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.0948
+        },
+        {
+          "score": "1-0",
+          "prob": 0.088
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0852
+        }
+      ],
+      "score_matrix": [
+        [
+          0.02842,
+          0.07044,
+          0.04084,
+          0.01879,
+          0.00649,
+          0.00179
+        ],
+        [
+          0.08801,
+          0.08519,
+          0.07312,
+          0.03365,
+          0.01161,
+          0.00321
+        ],
+        [
+          0.06869,
+          0.09483,
+          0.05891,
+          0.03012,
+          0.0104,
+          0.00287
+        ],
+        [
+          0.041,
+          0.0566,
+          0.03907,
+          0.01618,
+          0.0062,
+          0.00171
+        ],
+        [
+          0.01835,
+          0.02533,
+          0.01749,
+          0.00805,
+          0.0025,
+          0.00077
+        ],
+        [
+          0.00657,
+          0.00907,
+          0.00626,
+          0.00288,
+          0.00099,
+          0.00025
+        ]
+      ],
+      "features": {
+        "home_rest_days": 7.0,
+        "away_rest_days": 5.17,
+        "rest_days_diff": 1.83,
+        "home_matches_last_14d": 2.0,
+        "away_matches_last_14d": 2.0,
+        "home_venue_xg_for": 2.1,
+        "home_venue_xg_against": 1.1,
+        "away_venue_xg_for": 1.7667,
+        "away_venue_xg_against": 0.9889,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 1.3885,
+        "away_recent5_ppg": 1.3885,
+        "recent5_ppg_diff": 0.0,
+        "recent5_gd_diff": 0.1538,
+        "formation_matchup_xg_diff": 0.1264,
+        "formation_matchup_win_rate": 0.5563,
+        "home_formation_deviation": 0.2,
+        "away_formation_deviation": 0.0,
+        "home_xi_form": 0.1543,
+        "away_xi_form": 0.1467,
+        "xi_form_diff": 0.0076,
+        "home_out_of_pos_ratio": 0.5455,
+        "away_out_of_pos_ratio": 0.3636,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.7576,
+        "away_xi_synergy": 0.7879,
+        "home_lineup_stability": 0.6671,
+        "away_lineup_stability": 0.7276,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": 0.1632,
+        "home_defense": -0.05,
+        "away_attack": 0.0469,
+        "away_defense": -0.0745,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "M",
+          "M",
+          "G",
+          "B",
+          "G"
+        ],
+        "away": [
+          "M",
+          "G",
+          "M",
+          "B",
+          "G"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Alban Lafont",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "David Bates",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1321,
+              "replaces": null
+            },
+            {
+              "name": "Umut Meras",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1210,
+              "replaces": null
+            },
+            {
+              "name": "Gift Orban",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1193,
+              "replaces": null
+            },
+            {
+              "name": "Rayan Raveloson",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1328,
+              "replaces": null
+            },
+            {
+              "name": "Yira Sor",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 594,
+              "replaces": null
+            },
+            {
+              "name": "Dia Saba",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1213,
+              "replaces": null
+            },
+            {
+              "name": "Furkan Soyalp",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 803,
+              "replaces": null
+            },
+            {
+              "name": "Rayan Lutin",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 479,
+              "replaces": null
+            },
+            {
+              "name": "Mehmet Yesil",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 630,
+              "replaces": null
+            },
+            {
+              "name": "Lumbardh Dellova",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 957,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "3-4-1-2",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Arda Ozcimen",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1035,
+              "replaces": null
+            },
+            {
+              "name": "Taha Altikardes",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Malcom Bokele",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Rhaldney",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1152,
+              "replaces": null
+            },
+            {
+              "name": "Richard Akonnor",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1138,
+              "replaces": null
+            },
+            {
+              "name": "Arda Okan Kurtulan",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1337,
+              "replaces": null
+            },
+            {
+              "name": "Juan",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1064,
+              "replaces": null
+            },
+            {
+              "name": "Noah Sonko Sundberg",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 720,
+              "replaces": null
+            },
+            {
+              "name": "Alexis Antunes",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 832,
+              "replaces": null
+            },
+            {
+              "name": "Janderson",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 704,
+              "replaces": null
+            },
+            {
+              "name": "Novatus Miroshi",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 859,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 137,
+      "home_team": "Kasimpasa",
+      "away_team": "Fenerbahce",
+      "kickoff_utc": "2026-12-18T17:00:00+00:00",
+      "lambda_home": 1.43,
+      "lambda_away": 1.6,
+      "probs": {
+        "home": 0.3605,
+        "draw": 0.1998,
+        "away": 0.4397,
+        "over_25": 0.5876,
+        "under_25": 0.4124
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "0-1",
+          "prob": 0.0913
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0909
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0906
+        }
+      ],
+      "score_matrix": [
+        [
+          0.03371,
+          0.09135,
+          0.06355,
+          0.03395,
+          0.0136,
+          0.00436
+        ],
+        [
+          0.08258,
+          0.09091,
+          0.09058,
+          0.04839,
+          0.01939,
+          0.00621
+        ],
+        [
+          0.05028,
+          0.08057,
+          0.0581,
+          0.03448,
+          0.01382,
+          0.00443
+        ],
+        [
+          0.02389,
+          0.03828,
+          0.03067,
+          0.01475,
+          0.00656,
+          0.0021
+        ],
+        [
+          0.00851,
+          0.01364,
+          0.01093,
+          0.00584,
+          0.00211,
+          0.00075
+        ],
+        [
+          0.00243,
+          0.00389,
+          0.00312,
+          0.00166,
+          0.00067,
+          0.00019
+        ]
+      ],
+      "features": {
+        "home_rest_days": 6.27,
+        "away_rest_days": 5.04,
+        "rest_days_diff": 1.23,
+        "home_matches_last_14d": 2.0,
+        "away_matches_last_14d": 2.0,
+        "home_venue_xg_for": 1.6556,
+        "home_venue_xg_against": 1.2111,
+        "away_venue_xg_for": 1.8778,
+        "away_venue_xg_against": 1.1,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 1.85,
+        "away_recent5_ppg": 2.0038,
+        "recent5_ppg_diff": -0.1538,
+        "recent5_gd_diff": -1.0769,
+        "formation_matchup_xg_diff": -0.0972,
+        "formation_matchup_win_rate": 0.5755,
+        "home_formation_deviation": 0.2,
+        "away_formation_deviation": 0.0667,
+        "home_xi_form": 0.1241,
+        "away_xi_form": 0.215,
+        "xi_form_diff": -0.0909,
+        "home_out_of_pos_ratio": 0.3636,
+        "away_out_of_pos_ratio": 0.4545,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.7879,
+        "away_xi_synergy": 0.7576,
+        "home_lineup_stability": 0.6671,
+        "away_lineup_stability": 0.7179,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": 0.0063,
+        "home_defense": -0.0991,
+        "away_attack": 0.2551,
+        "away_defense": -0.1246,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "G",
+          "G",
+          "M",
+          "B",
+          "G"
+        ],
+        "away": [
+          "G",
+          "B",
+          "G",
+          "B",
+          "G"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Andreas Gianniotis",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Matei Ilie",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Adrian Benedyczak",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1312,
+              "replaces": null
+            },
+            {
+              "name": "Haris Hajradinovic",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 692,
+              "replaces": null
+            },
+            {
+              "name": "Jesurun Rak-Sakyi",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 702,
+              "replaces": null
+            },
+            {
+              "name": "Cláudio Winck",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1255,
+              "replaces": null
+            },
+            {
+              "name": "Ayberk Karapo",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 980,
+              "replaces": null
+            },
+            {
+              "name": "Elson Mendes Da Silva",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1081,
+              "replaces": null
+            },
+            {
+              "name": "Adem Arous",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 967,
+              "replaces": null
+            },
+            {
+              "name": "Kerem Demirbay",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1048,
+              "replaces": null
+            },
+            {
+              "name": "Andri Fannar Baldursson",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 797,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Ederson",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Milan Skriniar",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1330,
+              "replaces": null
+            },
+            {
+              "name": "Oguz Aydin",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 960,
+              "replaces": null
+            },
+            {
+              "name": "Mason Greenwood",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1065,
+              "replaces": null
+            },
+            {
+              "name": "Nélson Semedo",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1118,
+              "replaces": null
+            },
+            {
+              "name": "Ismail Yüksek",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 567,
+              "replaces": null
+            },
+            {
+              "name": "Vedat Muriqi",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 755,
+              "replaces": null
+            },
+            {
+              "name": "Irfan Can Kahveci",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 879,
+              "replaces": null
+            },
+            {
+              "name": "Matteo Guendouzi",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 1151,
+              "replaces": null
+            },
+            {
+              "name": "N'Golo Kanté",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 1051,
+              "replaces": null
+            },
+            {
+              "name": "Archie Brown",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 881,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 138,
+      "home_team": "Konyaspor",
+      "away_team": "Eyupspor",
+      "kickoff_utc": "2026-12-19T10:30:00+00:00",
+      "lambda_home": 1.77,
+      "lambda_away": 0.94,
+      "probs": {
+        "home": 0.5947,
+        "draw": 0.1922,
+        "away": 0.2131,
+        "over_25": 0.513,
+        "under_25": 0.487
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "1-0",
+          "prob": 0.1328
+        },
+        {
+          "score": "2-0",
+          "prob": 0.107
+        },
+        {
+          "score": "2-1",
+          "prob": 0.1
+        }
+      ],
+      "score_matrix": [
+        [
+          0.05058,
+          0.07585,
+          0.02985,
+          0.00931,
+          0.00218,
+          0.00041
+        ],
+        [
+          0.13285,
+          0.09088,
+          0.05285,
+          0.01648,
+          0.00385,
+          0.00072
+        ],
+        [
+          0.10696,
+          0.10004,
+          0.04211,
+          0.01459,
+          0.00341,
+          0.00064
+        ],
+        [
+          0.06313,
+          0.05904,
+          0.02761,
+          0.00775,
+          0.00201,
+          0.00038
+        ],
+        [
+          0.02794,
+          0.02614,
+          0.01222,
+          0.00381,
+          0.0008,
+          0.00017
+        ],
+        [
+          0.0099,
+          0.00926,
+          0.00433,
+          0.00135,
+          0.00032,
+          5e-05
+        ]
+      ],
+      "features": {
+        "home_rest_days": 5.9,
+        "away_rest_days": 6.77,
+        "rest_days_diff": -0.87,
+        "home_matches_last_14d": 2.0,
+        "away_matches_last_14d": 2.0,
+        "home_venue_xg_for": 1.2111,
+        "home_venue_xg_against": 1.3222,
+        "away_venue_xg_for": 0.5444,
+        "away_venue_xg_against": 2.5444,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 1.2346,
+        "away_recent5_ppg": 0.4654,
+        "recent5_ppg_diff": 0.7692,
+        "recent5_gd_diff": 1.3846,
+        "formation_matchup_xg_diff": 0.1264,
+        "formation_matchup_win_rate": 0.5563,
+        "home_formation_deviation": 0.8,
+        "away_formation_deviation": 0.7333,
+        "home_xi_form": 0.1274,
+        "away_xi_form": 0.1105,
+        "xi_form_diff": 0.017,
+        "home_out_of_pos_ratio": 0.6364,
+        "away_out_of_pos_ratio": 0.6364,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.6788,
+        "away_xi_synergy": 0.5273,
+        "home_lineup_stability": 0.618,
+        "away_lineup_stability": 0.7639,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": -0.1201,
+        "home_defense": -0.0004,
+        "away_attack": -0.3108,
+        "away_defense": 0.2527,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "M",
+          "M",
+          "G",
+          "G",
+          "M"
+        ],
+        "away": [
+          "M",
+          "M",
+          "M",
+          "B",
+          "M"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-4-2",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Bahadir Han Güngördü",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1008,
+              "replaces": null
+            },
+            {
+              "name": "Arthur Masuaku",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1075,
+              "replaces": null
+            },
+            {
+              "name": "Rajmund Tóth",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 939,
+              "replaces": null
+            },
+            {
+              "name": "Ugurcan Yazgili",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 914,
+              "replaces": null
+            },
+            {
+              "name": "Jackson Muleka",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1147,
+              "replaces": null
+            },
+            {
+              "name": "Jean-Luc Dompé",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 567,
+              "replaces": null
+            },
+            {
+              "name": "Enis Destan",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 427,
+              "replaces": null
+            },
+            {
+              "name": "Melih Ibrahimoglu",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1207,
+              "replaces": null
+            },
+            {
+              "name": "Ahmet Oguz",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 328,
+              "replaces": null
+            },
+            {
+              "name": "Deniz Turuc",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1103,
+              "replaces": null
+            },
+            {
+              "name": "Rayyan Baniya",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 880,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "5-3-2",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Emre Bilgin",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 675,
+              "replaces": null
+            },
+            {
+              "name": "Zak Jules",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Anil Yasar",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 845,
+              "replaces": null
+            },
+            {
+              "name": "Charles-Andre Raux Yao",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1030,
+              "replaces": null
+            },
+            {
+              "name": "Christ Sadia",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 426,
+              "replaces": null
+            },
+            {
+              "name": "David Costa",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1028,
+              "replaces": null
+            },
+            {
+              "name": "Yiğit Demir",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 344,
+              "replaces": null
+            },
+            {
+              "name": "Mete Demir",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 596,
+              "replaces": null
+            },
+            {
+              "name": "Tashkin Ilter",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 591,
+              "replaces": null
+            },
+            {
+              "name": "Hamza Akman",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 441,
+              "replaces": null
+            },
+            {
+              "name": "Yusuf Barasi",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 665,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 139,
+      "home_team": "Istanbul Basaksehir",
+      "away_team": "Erzurum BB",
+      "kickoff_utc": "2026-12-19T13:00:00+00:00",
+      "lambda_home": 2.06,
+      "lambda_away": 1.15,
+      "probs": {
+        "home": 0.6056,
+        "draw": 0.174,
+        "away": 0.2204,
+        "over_25": 0.6251,
+        "under_25": 0.3749
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.1004
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0957
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0877
+        }
+      ],
+      "score_matrix": [
+        [
+          0.02794,
+          0.05785,
+          0.02717,
+          0.01037,
+          0.00297,
+          0.00068
+        ],
+        [
+          0.09566,
+          0.07852,
+          0.0559,
+          0.02134,
+          0.00611,
+          0.0014
+        ],
+        [
+          0.08772,
+          0.10045,
+          0.05176,
+          0.02195,
+          0.00628,
+          0.00144
+        ],
+        [
+          0.06016,
+          0.06889,
+          0.03944,
+          0.01355,
+          0.00431,
+          0.00099
+        ],
+        [
+          0.03095,
+          0.03544,
+          0.02029,
+          0.00774,
+          0.002,
+          0.00051
+        ],
+        [
+          0.01274,
+          0.01458,
+          0.00835,
+          0.00319,
+          0.00091,
+          0.00019
+        ]
+      ],
+      "features": {
+        "home_rest_days": 6.0,
+        "away_rest_days": 7.1,
+        "rest_days_diff": -1.1,
+        "home_matches_last_14d": 2.0,
+        "away_matches_last_14d": 2.0,
+        "home_venue_xg_for": 2.5444,
+        "home_venue_xg_against": 1.5444,
+        "away_venue_xg_for": 0.9889,
+        "away_venue_xg_against": 1.5444,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 1.85,
+        "away_recent5_ppg": 0.4654,
+        "recent5_ppg_diff": 1.3846,
+        "recent5_gd_diff": 1.6923,
+        "formation_matchup_xg_diff": 0.1264,
+        "formation_matchup_win_rate": 0.5563,
+        "home_formation_deviation": 0.0667,
+        "away_formation_deviation": 0.6,
+        "home_xi_form": 0.1568,
+        "away_xi_form": 0.1371,
+        "xi_form_diff": 0.0197,
+        "home_out_of_pos_ratio": 0.4545,
+        "away_out_of_pos_ratio": 0.3636,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.6909,
+        "away_xi_synergy": 0.7758,
+        "home_lineup_stability": 0.7743,
+        "away_lineup_stability": 0.7064,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": 0.1397,
+        "home_defense": 0.0148,
+        "away_attack": -0.1747,
+        "away_defense": 0.0166,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "G",
+          "G",
+          "G",
+          "B",
+          "M"
+        ],
+        "away": [
+          "M",
+          "M",
+          "M",
+          "B",
+          "M"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Muhammed Sengezer",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1080,
+              "replaces": null
+            },
+            {
+              "name": "Eldor Shomurodov",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1280,
+              "replaces": null
+            },
+            {
+              "name": "Olivier Kemen",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1255,
+              "replaces": null
+            },
+            {
+              "name": "Ivan Brnic",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 832,
+              "replaces": null
+            },
+            {
+              "name": "Jakub Kaluzinski",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 895,
+              "replaces": null
+            },
+            {
+              "name": "Michal Karbownik",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 901,
+              "replaces": null
+            },
+            {
+              "name": "Andreas Skov Olsen",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1098,
+              "replaces": null
+            },
+            {
+              "name": "Jerome Opoku",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 814,
+              "replaces": null
+            },
+            {
+              "name": "Saba Kharebashvili",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 765,
+              "replaces": null
+            },
+            {
+              "name": "Davie Selke",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 481,
+              "replaces": null
+            },
+            {
+              "name": "Onur Bulut",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 327,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "5-4-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Ertugrul Taskiran",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 990,
+              "replaces": null
+            },
+            {
+              "name": "Amar Gerxhaliu",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Brandon Baiye",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1339,
+              "replaces": null
+            },
+            {
+              "name": "Orhan Ovacikli",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Guram Giorbelidze",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1147,
+              "replaces": null
+            },
+            {
+              "name": "Elisha Owusu",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1129,
+              "replaces": null
+            },
+            {
+              "name": "Ibrahim Diabate",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 535,
+              "replaces": null
+            },
+            {
+              "name": "Miguel Cardoso",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 832,
+              "replaces": null
+            },
+            {
+              "name": "Martín Rodríguez",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1136,
+              "replaces": null
+            },
+            {
+              "name": "Nihad Mujakic",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 1094,
+              "replaces": null
+            },
+            {
+              "name": "Gyrano Kerk",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 376,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 140,
+      "home_team": "Galatasaray",
+      "away_team": "Alanyaspor",
+      "kickoff_utc": "2026-12-19T16:00:00+00:00",
+      "lambda_home": 2.39,
+      "lambda_away": 1.05,
+      "probs": {
+        "home": 0.6901,
+        "draw": 0.1487,
+        "away": 0.1612,
+        "over_25": 0.6709,
+        "under_25": 0.3291
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.0978
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0934
+        },
+        {
+          "score": "1-0",
+          "prob": 0.087
+        }
+      ],
+      "score_matrix": [
+        [
+          0.02167,
+          0.04307,
+          0.01798,
+          0.00628,
+          0.00164,
+          0.00034
+        ],
+        [
+          0.08701,
+          0.06592,
+          0.04292,
+          0.01498,
+          0.00392,
+          0.00082
+        ],
+        [
+          0.09341,
+          0.09782,
+          0.04609,
+          0.01788,
+          0.00468,
+          0.00098
+        ],
+        [
+          0.07431,
+          0.07782,
+          0.04074,
+          0.0128,
+          0.00372,
+          0.00078
+        ],
+        [
+          0.04434,
+          0.04643,
+          0.02431,
+          0.00848,
+          0.002,
+          0.00047
+        ],
+        [
+          0.02116,
+          0.02216,
+          0.0116,
+          0.00405,
+          0.00106,
+          0.0002
+        ]
+      ],
+      "features": {
+        "home_rest_days": 7.0,
+        "away_rest_days": 7.12,
+        "rest_days_diff": -0.12,
+        "home_matches_last_14d": 1.0,
+        "away_matches_last_14d": 1.0,
+        "home_venue_xg_for": 2.1,
+        "home_venue_xg_against": 1.3222,
+        "away_venue_xg_for": 0.9889,
+        "away_venue_xg_against": 1.7667,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 2.3115,
+        "away_recent5_ppg": 0.4654,
+        "recent5_ppg_diff": 1.8462,
+        "recent5_gd_diff": 1.8462,
+        "formation_matchup_xg_diff": -0.0972,
+        "formation_matchup_win_rate": 0.5755,
+        "home_formation_deviation": 0.0,
+        "away_formation_deviation": 0.8667,
+        "home_xi_form": 0.1771,
+        "away_xi_form": 0.1234,
+        "xi_form_diff": 0.0537,
+        "home_out_of_pos_ratio": 0.3636,
+        "away_out_of_pos_ratio": 0.2727,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.7091,
+        "away_xi_synergy": 0.7333,
+        "home_lineup_stability": 0.5525,
+        "away_lineup_stability": 0.6786,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": 0.2274,
+        "home_defense": -0.0879,
+        "away_attack": -0.1749,
+        "away_defense": 0.0726,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "G",
+          "G",
+          "B",
+          "G",
+          "G"
+        ],
+        "away": [
+          "M",
+          "M",
+          "M",
+          "B",
+          "M"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Ugurcan Çakir",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Baris Alper Yilmaz",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1039,
+              "replaces": null
+            },
+            {
+              "name": "Alexey Batrakov",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 828,
+              "replaces": null
+            },
+            {
+              "name": "Yunus Akgün",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1102,
+              "replaces": null
+            },
+            {
+              "name": "Lucas Torreira",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1077,
+              "replaces": null
+            },
+            {
+              "name": "Ismail Jakobs",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 916,
+              "replaces": null
+            },
+            {
+              "name": "Eren Elmali",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 670,
+              "replaces": null
+            },
+            {
+              "name": "Deniz Gül",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 590,
+              "replaces": null
+            },
+            {
+              "name": "Gabriel Sara",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 1000,
+              "replaces": null
+            },
+            {
+              "name": "Wilfried Singo",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 410,
+              "replaces": null
+            },
+            {
+              "name": "Davinson Sánchez",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 1130,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Paulo Victor",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Fidan Aliti",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Florent Hadergjonaj",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Maestro",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 669,
+              "replaces": null
+            },
+            {
+              "name": "Hwang Ui-Jo",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 724,
+              "replaces": null
+            },
+            {
+              "name": "Ruan",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1251,
+              "replaces": null
+            },
+            {
+              "name": "Nuno Lima",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Ianis Hagi",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 568,
+              "replaces": null
+            },
+            {
+              "name": "Yusuf Ozdemir",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 417,
+              "replaces": null
+            },
+            {
+              "name": "Baran Gezek",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 1002,
+              "replaces": null
+            },
+            {
+              "name": "Fatih Aksoy",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 2,
+              "season_minutes": 690,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 141,
+      "home_team": "Genclerbirligi",
+      "away_team": "Çorum FK",
+      "kickoff_utc": "2026-12-20T10:30:00+00:00",
+      "lambda_home": 1.57,
+      "lambda_away": 1.26,
+      "probs": {
+        "home": 0.4691,
+        "draw": 0.2051,
+        "away": 0.3257,
+        "over_25": 0.5432,
+        "under_25": 0.4568
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "1-0",
+          "prob": 0.1073
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0959
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0938
+        }
+      ],
+      "score_matrix": [
+        [
+          0.04274,
+          0.08856,
+          0.04781,
+          0.02009,
+          0.00633,
+          0.0016
+        ],
+        [
+          0.10734,
+          0.09593,
+          0.07518,
+          0.03159,
+          0.00995,
+          0.00251
+        ],
+        [
+          0.0744,
+          0.09378,
+          0.05319,
+          0.02483,
+          0.00783,
+          0.00197
+        ],
+        [
+          0.039,
+          0.04915,
+          0.03098,
+          0.01171,
+          0.0041,
+          0.00103
+        ],
+        [
+          0.01533,
+          0.01932,
+          0.01218,
+          0.00512,
+          0.00145,
+          0.00041
+        ],
+        [
+          0.00482,
+          0.00608,
+          0.00383,
+          0.00161,
+          0.00051,
+          0.00012
+        ]
+      ],
+      "features": {
+        "home_rest_days": 7.0,
+        "away_rest_days": 8.73,
+        "rest_days_diff": -1.73,
+        "home_matches_last_14d": 2.0,
+        "away_matches_last_14d": 2.0,
+        "home_venue_xg_for": 1.4333,
+        "home_venue_xg_against": 0.9889,
+        "away_venue_xg_for": 1.8778,
+        "away_venue_xg_against": 1.6556,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 0.9269,
+        "away_recent5_ppg": 0.3115,
+        "recent5_ppg_diff": 0.6154,
+        "recent5_gd_diff": 1.5385,
+        "formation_matchup_xg_diff": 0.1803,
+        "formation_matchup_win_rate": 0.598,
+        "home_formation_deviation": 0.8667,
+        "away_formation_deviation": 0.7333,
+        "home_xi_form": 0.148,
+        "away_xi_form": 0.1756,
+        "xi_form_diff": -0.0276,
+        "home_out_of_pos_ratio": 0.5455,
+        "away_out_of_pos_ratio": 0.2727,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.6424,
+        "away_xi_synergy": 0.6606,
+        "home_lineup_stability": 0.6359,
+        "away_lineup_stability": 0.5845,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": -0.1416,
+        "home_defense": 0.0291,
+        "away_attack": -0.0607,
+        "away_defense": 0.186,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "M",
+          "G",
+          "M",
+          "B",
+          "M"
+        ],
+        "away": [
+          "M",
+          "M",
+          "M",
+          "M",
+          "M"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Irfan Can Egribayat",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Ogulcan Ülgün",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1077,
+              "replaces": null
+            },
+            {
+              "name": "Cheikh Niasse",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 539,
+              "replaces": null
+            },
+            {
+              "name": "Adama Traoré",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1010,
+              "replaces": null
+            },
+            {
+              "name": "Pedro Mendes",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 853,
+              "replaces": null
+            },
+            {
+              "name": "Metehan Baltaci",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 738,
+              "replaces": null
+            },
+            {
+              "name": "Arda Çelik",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 439,
+              "replaces": null
+            },
+            {
+              "name": "Tiago Gouveia",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 978,
+              "replaces": null
+            },
+            {
+              "name": "Yigit Hamza Aydar",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 382,
+              "replaces": null
+            },
+            {
+              "name": "Pedro Pereira",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 807,
+              "replaces": null
+            },
+            {
+              "name": "Franco Tongya",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 1115,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "4-4-2",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Marcos Felipe",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Ylber Ramadani",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1100,
+              "replaces": null
+            },
+            {
+              "name": "Çaglar Söyüncü",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 800,
+              "replaces": null
+            },
+            {
+              "name": "Jesús Ramírez",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1255,
+              "replaces": null
+            },
+            {
+              "name": "Alexandros Kyziridis",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1111,
+              "replaces": null
+            },
+            {
+              "name": "Alexandre Penetra",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 990,
+              "replaces": null
+            },
+            {
+              "name": "Mohammed Diomande",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1002,
+              "replaces": null
+            },
+            {
+              "name": "Andrei Borza",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 964,
+              "replaces": null
+            },
+            {
+              "name": "Serdar Saatci",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 440,
+              "replaces": null
+            },
+            {
+              "name": "Youssoufa Moukoko",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 2,
+              "season_minutes": 344,
+              "replaces": null
+            },
+            {
+              "name": "Arda Hilmi Şengül",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 2,
+              "season_minutes": 314,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 142,
+      "home_team": "Samsunspor",
+      "away_team": "Gaziantep FK",
+      "kickoff_utc": "2026-12-20T13:00:00+00:00",
+      "lambda_home": 1.75,
+      "lambda_away": 1.31,
+      "probs": {
+        "home": 0.4995,
+        "draw": 0.1944,
+        "away": 0.306,
+        "over_25": 0.5938,
+        "under_25": 0.4062
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.0961
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0957
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0885
+        }
+      ],
+      "score_matrix": [
+        [
+          0.03276,
+          0.07469,
+          0.04122,
+          0.01799,
+          0.00589,
+          0.00154
+        ],
+        [
+          0.09573,
+          0.08846,
+          0.072,
+          0.03142,
+          0.01028,
+          0.00269
+        ],
+        [
+          0.07337,
+          0.09606,
+          0.05659,
+          0.02744,
+          0.00898,
+          0.00235
+        ],
+        [
+          0.04272,
+          0.05592,
+          0.03661,
+          0.01438,
+          0.00523,
+          0.00137
+        ],
+        [
+          0.01865,
+          0.02442,
+          0.01598,
+          0.00698,
+          0.00205,
+          0.0006
+        ],
+        [
+          0.00652,
+          0.00853,
+          0.00558,
+          0.00244,
+          0.0008,
+          0.00019
+        ]
+      ],
+      "features": {
+        "home_rest_days": 8.0,
+        "away_rest_days": 5.83,
+        "rest_days_diff": 2.17,
+        "home_matches_last_14d": 2.0,
+        "away_matches_last_14d": 1.0,
+        "home_venue_xg_for": 1.1,
+        "home_venue_xg_against": 1.8778,
+        "away_venue_xg_for": 0.9889,
+        "away_venue_xg_against": 1.6556,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 1.6962,
+        "away_recent5_ppg": 0.3115,
+        "recent5_ppg_diff": 1.3846,
+        "recent5_gd_diff": 1.0769,
+        "formation_matchup_xg_diff": 0.4722,
+        "formation_matchup_win_rate": 0.5957,
+        "home_formation_deviation": 0.5333,
+        "away_formation_deviation": 0.4667,
+        "home_xi_form": 0.1323,
+        "away_xi_form": 0.1767,
+        "xi_form_diff": -0.0444,
+        "home_out_of_pos_ratio": 0.6364,
+        "away_out_of_pos_ratio": 0.6364,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.6303,
+        "away_xi_synergy": 0.6182,
+        "home_lineup_stability": 0.8397,
+        "away_lineup_stability": 0.6331,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": -0.0086,
+        "home_defense": 0.195,
+        "away_attack": -0.2209,
+        "away_defense": 0.098,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "G",
+          "M",
+          "G",
+          "M",
+          "G"
+        ],
+        "away": [
+          "M",
+          "M",
+          "M",
+          "M",
+          "M"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-2-3-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Bilal Biyazit",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 540,
+              "replaces": null
+            },
+            {
+              "name": "Logi Tomasson",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Strahinja Erakovic",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 832,
+              "replaces": null
+            },
+            {
+              "name": "Igor Drapinski",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 624,
+              "replaces": null
+            },
+            {
+              "name": "Elliot Watt",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1006,
+              "replaces": null
+            },
+            {
+              "name": "Mohamed Bayo",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 887,
+              "replaces": null
+            },
+            {
+              "name": "Tanguy Coulibaly",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 749,
+              "replaces": null
+            },
+            {
+              "name": "Antoine Sekongo",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 800,
+              "replaces": null
+            },
+            {
+              "name": "Afonso Sousa",
+              "position": "AM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 499,
+              "replaces": null
+            },
+            {
+              "name": "Josafat Mendes",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1242,
+              "replaces": null
+            },
+            {
+              "name": "Samed Onur",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 586,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "4-1-4-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Mehmet Ataberk Dadadeniz",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 360,
+              "replaces": null
+            },
+            {
+              "name": "Myenty Abena",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1202,
+              "replaces": null
+            },
+            {
+              "name": "Deian Sorescu",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1236,
+              "replaces": null
+            },
+            {
+              "name": "Arda Kizildag",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 777,
+              "replaces": null
+            },
+            {
+              "name": "Efe Sarikaya",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 436,
+              "replaces": null
+            },
+            {
+              "name": "Halil Dervisoglu",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 634,
+              "replaces": null
+            },
+            {
+              "name": "Ulrich Meleke",
+              "position": "DM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 869,
+              "replaces": null
+            },
+            {
+              "name": "Kacper Kozlowski",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1123,
+              "replaces": null
+            },
+            {
+              "name": "Drissa Camara",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 800,
+              "replaces": null
+            },
+            {
+              "name": "Ogün Özçiçek",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 432,
+              "replaces": null
+            },
+            {
+              "name": "Victor Gidado",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 830,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 143,
+      "home_team": "Besiktas",
+      "away_team": "Caykur Rizespor",
+      "kickoff_utc": "2026-12-20T16:00:00+00:00",
+      "lambda_home": 2.12,
+      "lambda_away": 1.34,
+      "probs": {
+        "home": 0.5733,
+        "draw": 0.1734,
+        "away": 0.2533,
+        "over_25": 0.6771,
+        "under_25": 0.3229
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.0963
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0772
+        },
+        {
+          "score": "1-1",
+          "prob": 0.073
+        }
+      ],
+      "score_matrix": [
+        [
+          0.01992,
+          0.05241,
+          0.02873,
+          0.01288,
+          0.00433,
+          0.00116
+        ],
+        [
+          0.07716,
+          0.07298,
+          0.06101,
+          0.02734,
+          0.00919,
+          0.00247
+        ],
+        [
+          0.07166,
+          0.09634,
+          0.05829,
+          0.02902,
+          0.00976,
+          0.00262
+        ],
+        [
+          0.05071,
+          0.06818,
+          0.04583,
+          0.01849,
+          0.0069,
+          0.00186
+        ],
+        [
+          0.02692,
+          0.03619,
+          0.02433,
+          0.0109,
+          0.0033,
+          0.00099
+        ],
+        [
+          0.01143,
+          0.01537,
+          0.01033,
+          0.00463,
+          0.00156,
+          0.00038
+        ]
+      ],
+      "features": {
+        "home_rest_days": 5.96,
+        "away_rest_days": 7.12,
+        "rest_days_diff": -1.16,
+        "home_matches_last_14d": 1.0,
+        "away_matches_last_14d": 1.0,
+        "home_venue_xg_for": 2.3222,
+        "home_venue_xg_against": 0.8778,
+        "away_venue_xg_for": 1.4333,
+        "away_venue_xg_against": 1.2111,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 2.3115,
+        "away_recent5_ppg": 2.1577,
+        "recent5_ppg_diff": 0.1538,
+        "recent5_gd_diff": 0.9231,
+        "formation_matchup_xg_diff": -0.1984,
+        "formation_matchup_win_rate": 0.4939,
+        "home_formation_deviation": 0.0,
+        "away_formation_deviation": 0.2667,
+        "home_xi_form": 0.1863,
+        "away_xi_form": 0.1505,
+        "xi_form_diff": 0.0359,
+        "home_out_of_pos_ratio": 0.1818,
+        "away_out_of_pos_ratio": 0.4545,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.7939,
+        "away_xi_synergy": 0.7576,
+        "home_lineup_stability": 0.6016,
+        "away_lineup_stability": 0.8021,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": 0.2574,
+        "home_defense": -0.061,
+        "away_attack": 0.041,
+        "away_defense": -0.0369,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "G",
+          "G",
+          "B",
+          "G",
+          "G"
+        ],
+        "away": [
+          "G",
+          "G",
+          "G",
+          "M",
+          "G"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-1-4-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Alexander Nübel",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Salih Özcan",
+              "position": "DM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1263,
+              "replaces": null
+            },
+            {
+              "name": "Amir Murillo",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1144,
+              "replaces": null
+            },
+            {
+              "name": "Dusan Vlahovic",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1039,
+              "replaces": null
+            },
+            {
+              "name": "Leandro Trossard",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1098,
+              "replaces": null
+            },
+            {
+              "name": "Emmanuel Agbadou",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1173,
+              "replaces": null
+            },
+            {
+              "name": "Orkun Kökçü",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 925,
+              "replaces": null
+            },
+            {
+              "name": "Emir Han Topcu",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 899,
+              "replaces": null
+            },
+            {
+              "name": "Ridvan Yilmaz",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 954,
+              "replaces": null
+            },
+            {
+              "name": "Junior Olaitan",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 912,
+              "replaces": null
+            },
+            {
+              "name": "Wilfred Ndidi",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 517,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "4-1-4-1",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Zafer Görgen",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 432,
+              "replaces": null
+            },
+            {
+              "name": "Mithat Pala",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Siaka Bakayoko",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 738,
+              "replaces": null
+            },
+            {
+              "name": "Ibrahim Olawoyin",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1174,
+              "replaces": null
+            },
+            {
+              "name": "Zakaria Ariss",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1163,
+              "replaces": null
+            },
+            {
+              "name": "Adedire Mebude",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 752,
+              "replaces": null
+            },
+            {
+              "name": "Taylan Antalyali",
+              "position": "DM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1132,
+              "replaces": null
+            },
+            {
+              "name": "Ali Sowe",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1103,
+              "replaces": null
+            },
+            {
+              "name": "Qazim Laçi",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1142,
+              "replaces": null
+            },
+            {
+              "name": "Ahmed Kutucu",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 848,
+              "replaces": null
+            },
+            {
+              "name": "Attila Mocsi",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 923,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "match_id": 144,
+      "home_team": "Trabzonspor",
+      "away_team": "Kocaelispor",
+      "kickoff_utc": "2026-12-21T17:00:00+00:00",
+      "lambda_home": 1.57,
+      "lambda_away": 1.09,
+      "probs": {
+        "home": 0.5086,
+        "draw": 0.2081,
+        "away": 0.2832,
+        "over_25": 0.5027,
+        "under_25": 0.4973
+      },
+      "market": null,
+      "max_edge": 0.0,
+      "edge_label": null,
+      "top3_scores": [
+        {
+          "score": "1-0",
+          "prob": 0.1251
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0984
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0962
+        }
+      ],
+      "score_matrix": [
+        [
+          0.05241,
+          0.09086,
+          0.04251,
+          0.01548,
+          0.00423,
+          0.00092
+        ],
+        [
+          0.12505,
+          0.0984,
+          0.06682,
+          0.02433,
+          0.00664,
+          0.00145
+        ],
+        [
+          0.08805,
+          0.09617,
+          0.04727,
+          0.01912,
+          0.00522,
+          0.00114
+        ],
+        [
+          0.04614,
+          0.0504,
+          0.02752,
+          0.00902,
+          0.00274,
+          0.0006
+        ],
+        [
+          0.01813,
+          0.01981,
+          0.01082,
+          0.00394,
+          0.00097,
+          0.00023
+        ],
+        [
+          0.0057,
+          0.00623,
+          0.0034,
+          0.00124,
+          0.00034,
+          7e-05
+        ]
+      ],
+      "features": {
+        "home_rest_days": 8.04,
+        "away_rest_days": 8.27,
+        "rest_days_diff": -0.23,
+        "home_matches_last_14d": 1.0,
+        "away_matches_last_14d": 1.0,
+        "home_venue_xg_for": 2.3222,
+        "home_venue_xg_against": 0.4333,
+        "away_venue_xg_for": 1.3222,
+        "away_venue_xg_against": 1.1,
+        "home_finishing_delta": 0.0,
+        "away_finishing_delta": 0.0,
+        "home_recent5_ppg": 2.1577,
+        "away_recent5_ppg": 2.0038,
+        "recent5_ppg_diff": 0.1538,
+        "recent5_gd_diff": 0.1538,
+        "formation_matchup_xg_diff": 0.1803,
+        "formation_matchup_win_rate": 0.598,
+        "home_formation_deviation": 0.5333,
+        "away_formation_deviation": 0.4667,
+        "home_xi_form": 0.1848,
+        "away_xi_form": 0.2746,
+        "xi_form_diff": -0.0898,
+        "home_out_of_pos_ratio": 0.4545,
+        "away_out_of_pos_ratio": 0.6364,
+        "home_lineup_dropoff": 0.0,
+        "away_lineup_dropoff": 0.0,
+        "dropoff_diff": 0.0,
+        "home_xi_synergy": 0.8,
+        "away_xi_synergy": 0.7212,
+        "home_lineup_stability": 0.6923,
+        "away_lineup_stability": 0.739,
+        "lgbm_blend_weight": 0.5,
+        "draw_scale": 0.9,
+        "home_attack": 0.1085,
+        "home_defense": -0.1998,
+        "away_attack": -0.0299,
+        "away_defense": -0.1268,
+        "training_matches": 135.0,
+        "rho": 0.1065
+      },
+      "form": {
+        "home": [
+          "G",
+          "G",
+          "G",
+          "G",
+          "M"
+        ],
+        "away": [
+          "G",
+          "B",
+          "G",
+          "B",
+          "G"
+        ]
+      },
+      "lineups": {
+        "home": {
+          "formation": "4-3-3",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "André Onana",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Wagner Pina",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1189,
+              "replaces": null
+            },
+            {
+              "name": "Noah Saviolo",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 741,
+              "replaces": null
+            },
+            {
+              "name": "Fabinho",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1051,
+              "replaces": null
+            },
+            {
+              "name": "Mohamed Salah",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1232,
+              "replaces": null
+            },
+            {
+              "name": "Ernest Muçi",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1031,
+              "replaces": null
+            },
+            {
+              "name": "Ozan Tufan",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 745,
+              "replaces": null
+            },
+            {
+              "name": "Sidny Lopes Cabral",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 856,
+              "replaces": null
+            },
+            {
+              "name": "Stefan Savic",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1259,
+              "replaces": null
+            },
+            {
+              "name": "Chibuike Nwaiwu",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1253,
+              "replaces": null
+            },
+            {
+              "name": "Paul Onuachu",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 864,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        },
+        "away": {
+          "formation": "4-3-3",
+          "matches_sampled": 5,
+          "starters": [
+            {
+              "name": "Serhat Öztasdelen",
+              "position": "GK",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1350,
+              "replaces": null
+            },
+            {
+              "name": "Berkan Kutlu",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1279,
+              "replaces": null
+            },
+            {
+              "name": "Anfernee Dijksteel",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1260,
+              "replaces": null
+            },
+            {
+              "name": "Ugur Kaan Yildiz",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 1066,
+              "replaces": null
+            },
+            {
+              "name": "Rigoberto Rivas",
+              "position": "FB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 736,
+              "replaces": null
+            },
+            {
+              "name": "Makana Baku",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 5,
+              "season_minutes": 868,
+              "replaces": null
+            },
+            {
+              "name": "Gonçalo Santos Sousa",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1068,
+              "replaces": null
+            },
+            {
+              "name": "Matej Maglica",
+              "position": "CB",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 663,
+              "replaces": null
+            },
+            {
+              "name": "Mahamadou Susoho",
+              "position": "W",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 4,
+              "season_minutes": 1004,
+              "replaces": null
+            },
+            {
+              "name": "Tayfur Bingöl",
+              "position": "CM",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 458,
+              "replaces": null
+            },
+            {
+              "name": "Florian Ayé",
+              "position": "ST",
+              "play_probability": 0.95,
+              "status": "available",
+              "recent_starts": 3,
+              "season_minutes": 733,
+              "replaces": null
+            }
+          ],
+          "missing": []
+        }
+      }
+    }
+  ],
+  "backtest": {
+    "models": [
+      {
+        "key": "dixon_coles",
+        "label": "Baz Dixon-Coles (xG + Prior)",
+        "rps": 0.2179,
+        "log_loss": 0.9781,
+        "brier": 0.5815
+      },
+      {
+        "key": "hybrid_lgbm",
+        "label": "Hibrit (Dixon-Coles + LightGBM)",
+        "rps": 0.2146,
+        "log_loss": 0.9682,
+        "brier": 0.5741
+      },
+      {
+        "key": "base",
+        "label": "Tarihsel 1-X-2 Tabanı",
+        "rps": 0.2424,
+        "log_loss": 1.0402,
+        "brier": 0.6299
+      }
+    ],
+    "n_matches": 135
+  }
+}
